@@ -4,6 +4,5 @@ class HashBuilder
   end
 
   def call
-
   end
 end
